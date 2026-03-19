@@ -1,0 +1,44 @@
+name: FKeys
+options:
+  bundleIdPrefix: com.fkeys
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16.0"
+settings:
+  base:
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.9"
+    CODE_SIGN_IDENTITY: "Apple Development"
+    CODE_SIGN_STYLE: "Automatic"
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  FKeys:
+    type: application
+    platform: macOS
+    sources:
+      - path: FKeys
+      - path: Shared
+    settings:
+      base:
+        INFOPLIST_FILE: FKeys/Info.plist
+        CODE_SIGN_ENTITLEMENTS: FKeys/FKeys.entitlements
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+        GENERATE_INFOPLIST_FILE: false
+    dependencies:
+      - target: FKeysWidget
+
+  FKeysWidget:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: FKeysWidget
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fkeys.FKeys.FKeysWidget
+        INFOPLIST_FILE: FKeysWidget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: FKeysWidget/FKeysWidget.entitlements
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks"
+        GENERATE_INFOPLIST_FILE: false

@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		15E2D7E151A222A5B59E78F0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DAABE95C32CBFA61DDE7F05 /* AppDelegate.swift */; };
+		3AC86E2B6D9EA746C695F333 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 213FF1DFE9D4E58C6408D1F3 /* MenuBarView.swift */; };
+		5A89C44CB39AE7EEB5EAAA17 /* FKeysWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57BC0DC3EF9E05B37EAAE4C6 /* FKeysWidgetBundle.swift */; };
+		7164024CBD2E9962729DAE76 /* FKeysApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF06E66FAC7A1ADCD4F1E4F /* FKeysApp.swift */; };
+		9A84A540C035AF6CB2C2738C /* FKeysControlWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA8C08B1DFE12CA9F1D708C2 /* FKeysControlWidget.swift */; };
+		B56AEC4249940CA451F5CE6A /* FKeysIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C455BEED0AB5A3D8E7AD072 /* FKeysIntent.swift */; };
+		B8B59B59B7971024257F1C08 /* SystemControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEDAF4075DA13941F28F27A5 /* SystemControls.swift */; };
+		DEBFBED65CAD68B71E9C95C6 /* SystemControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEDAF4075DA13941F28F27A5 /* SystemControls.swift */; };
+		FB4E6CDFFA9EC3D353CF96A3 /* FKeysWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B8AA12BFEE92CCC0E26E5E05 /* FKeysWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		89EDDBCFED06471D3F7FF7E0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A3EF214FA6A8F2CB757C7CC2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C7F689FE7A3FB97EC7BAC59;
+			remoteInfo = FKeysWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		37E447B65542DA2520E4C1C0 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FB4E6CDFFA9EC3D353CF96A3 /* FKeysWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		04553AE7A365C4CD2A6322F7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0DAABE95C32CBFA61DDE7F05 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1C455BEED0AB5A3D8E7AD072 /* FKeysIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeysIntent.swift; sourceTree = "<group>"; };
+		213FF1DFE9D4E58C6408D1F3 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		4FCFC39051982CEA2C7D8C9D /* FKeys.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FKeys.entitlements; sourceTree = "<group>"; };
+		57BC0DC3EF9E05B37EAAE4C6 /* FKeysWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeysWidgetBundle.swift; sourceTree = "<group>"; };
+		5EFA97D28D129162797BD9F0 /* FKeysWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FKeysWidget.entitlements; sourceTree = "<group>"; };
+		8FF06E66FAC7A1ADCD4F1E4F /* FKeysApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeysApp.swift; sourceTree = "<group>"; };
+		AEDAF4075DA13941F28F27A5 /* SystemControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemControls.swift; sourceTree = "<group>"; };
+		B8AA12BFEE92CCC0E26E5E05 /* FKeysWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FKeysWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C069043A958B686323A8C1FB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DA8C08B1DFE12CA9F1D708C2 /* FKeysControlWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FKeysControlWidget.swift; sourceTree = "<group>"; };
+		DDE7F18B2AE8520C0D2CB3DD /* FKeys.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FKeys.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07E445D092104B21FC5EA9D1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AEDAF4075DA13941F28F27A5 /* SystemControls.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		C1DEDAD724146F9F5C6F708D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DDE7F18B2AE8520C0D2CB3DD /* FKeys.app */,
+				B8AA12BFEE92CCC0E26E5E05 /* FKeysWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C9B91912FBA243B7954AC174 /* FKeysWidget */ = {
+			isa = PBXGroup;
+			children = (
+				DA8C08B1DFE12CA9F1D708C2 /* FKeysControlWidget.swift */,
+				1C455BEED0AB5A3D8E7AD072 /* FKeysIntent.swift */,
+				5EFA97D28D129162797BD9F0 /* FKeysWidget.entitlements */,
+				57BC0DC3EF9E05B37EAAE4C6 /* FKeysWidgetBundle.swift */,
+				04553AE7A365C4CD2A6322F7 /* Info.plist */,
+			);
+			path = FKeysWidget;
+			sourceTree = "<group>";
+		};
+		D3ECF0DC01A98EDB7F9269A3 /* FKeys */ = {
+			isa = PBXGroup;
+			children = (
+				0DAABE95C32CBFA61DDE7F05 /* AppDelegate.swift */,
+				4FCFC39051982CEA2C7D8C9D /* FKeys.entitlements */,
+				8FF06E66FAC7A1ADCD4F1E4F /* FKeysApp.swift */,
+				C069043A958B686323A8C1FB /* Info.plist */,
+				213FF1DFE9D4E58C6408D1F3 /* MenuBarView.swift */,
+			);
+			path = FKeys;
+			sourceTree = "<group>";
+		};
+		F288C12DB53556D0723D309D = {
+			isa = PBXGroup;
+			children = (
+				D3ECF0DC01A98EDB7F9269A3 /* FKeys */,
+				C9B91912FBA243B7954AC174 /* FKeysWidget */,
+				07E445D092104B21FC5EA9D1 /* Shared */,
+				C1DEDAD724146F9F5C6F708D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4C7F689FE7A3FB97EC7BAC59 /* FKeysWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A62187E07209D5EDDB0624B4 /* Build configuration list for PBXNativeTarget "FKeysWidget" */;
+			buildPhases = (
+				5E9BD72D19D9E8815837A240 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FKeysWidget;
+			packageProductDependencies = (
+			);
+			productName = FKeysWidget;
+			productReference = B8AA12BFEE92CCC0E26E5E05 /* FKeysWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FFA3BEC8DC51E28B66A4FCF4 /* FKeys */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E39A99C949043EDE61F4582C /* Build configuration list for PBXNativeTarget "FKeys" */;
+			buildPhases = (
+				4E74FF1AB74BA703AD42F925 /* Sources */,
+				37E447B65542DA2520E4C1C0 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E6A7A85C657889D19270987B /* PBXTargetDependency */,
+			);
+			name = FKeys;
+			packageProductDependencies = (
+			);
+			productName = FKeys;
+			productReference = DDE7F18B2AE8520C0D2CB3DD /* FKeys.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A3EF214FA6A8F2CB757C7CC2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4C7F689FE7A3FB97EC7BAC59 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					FFA3BEC8DC51E28B66A4FCF4 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 40AB6BF4DBE92A253DD72C73 /* Build configuration list for PBXProject "FKeys" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F288C12DB53556D0723D309D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C1DEDAD724146F9F5C6F708D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FFA3BEC8DC51E28B66A4FCF4 /* FKeys */,
+				4C7F689FE7A3FB97EC7BAC59 /* FKeysWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4E74FF1AB74BA703AD42F925 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15E2D7E151A222A5B59E78F0 /* AppDelegate.swift in Sources */,
+				7164024CBD2E9962729DAE76 /* FKeysApp.swift in Sources */,
+				3AC86E2B6D9EA746C695F333 /* MenuBarView.swift in Sources */,
+				B8B59B59B7971024257F1C08 /* SystemControls.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E9BD72D19D9E8815837A240 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A84A540C035AF6CB2C2738C /* FKeysControlWidget.swift in Sources */,
+				B56AEC4249940CA451F5CE6A /* FKeysIntent.swift in Sources */,
+				5A89C44CB39AE7EEB5EAAA17 /* FKeysWidgetBundle.swift in Sources */,
+				DEBFBED65CAD68B71E9C95C6 /* SystemControls.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E6A7A85C657889D19270987B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C7F689FE7A3FB97EC7BAC59 /* FKeysWidget */;
+			targetProxy = 89EDDBCFED06471D3F7FF7E0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4BE7BFC42838417E5E4AE21A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FKeysWidget/FKeysWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FKeysWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.fkeys.FKeys.FKeysWidget;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		9C89458B94E78505F5EAD42B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FKeysWidget/FKeysWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FKeysWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.fkeys.FKeys.FKeysWidget;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C10847C62FAB11A0AB51E3C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FKeys/FKeys.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FKeys/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.fkeys.FKeys;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		CBF7795844417E46BBA5F02A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		D2640968045468AFA8B6CE4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		F3A2CE4F46EE004A620F331D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FKeys/FKeys.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FKeys/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.fkeys.FKeys;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		40AB6BF4DBE92A253DD72C73 /* Build configuration list for PBXProject "FKeys" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2640968045468AFA8B6CE4C /* Debug */,
+				CBF7795844417E46BBA5F02A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A62187E07209D5EDDB0624B4 /* Build configuration list for PBXNativeTarget "FKeysWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C89458B94E78505F5EAD42B /* Debug */,
+				4BE7BFC42838417E5E4AE21A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E39A99C949043EDE61F4582C /* Build configuration list for PBXNativeTarget "FKeys" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C10847C62FAB11A0AB51E3C4 /* Debug */,
+				F3A2CE4F46EE004A620F331D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A3EF214FA6A8F2CB757C7CC2 /* Project object */;
+}
